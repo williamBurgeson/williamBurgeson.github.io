@@ -12,7 +12,9 @@ Built with Claude Code as an AI pair programmer, in small reviewed increments. M
 
 This vite template based react app is designed to model a modern react app of moderate complexity to show upcoming charter flights as well as the ability to select airports all over the world using a leaflet driven map. Note the Airports AI app was based on the functionality in this one.
 
-This app is an ongoing project; when complete the intention is to allow the user to create and fully search all flights in the system. The conceptual idea is to evoke the functionality of reserving seats on a flight which we are all familiar with, but without the functional complexity of the extra logical layer of airports -> flights -> seats. Imagine yourself wealthy enough to be able to reserve the entire plane, rather than having to select seats on existing flights! Sadly this will remain a fantasy for the user to indulge their own imagination in, while allowing the functionality to pretend to do so...
+This app allows the user to search for airports throughout the world using either a zoomable world map (based on Leaflet); based on nearest airports to a point, or by continent and country. You can also book a flight, using the same components. To simplify the application logic you actually book the entire plane as a charter flight. Imagine having the resources to do that... imagine where you could fly to in the world! And it won't cost a penny. We've already seeded some flights into the system for you. Don't worry: they're not real flights, just generated with weighted randomness on the client. Refresh the browser and they're gone, and a new set of flights will have been generated.
+
+It uses MUI controls to give a Google Material look and feel. There's no store at the moment. We might add that later.
 
 More information in the readme in the repo
 
