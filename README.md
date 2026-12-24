@@ -14,6 +14,8 @@ This vite template based react app is designed to model a modern react app of mo
 
 This app allows the user to search for airports throughout the world using either a zoomable world map (based on Leaflet); based on nearest airports to a point, or by continent and country. You can also book a flight, using the same components. To simplify the application logic you actually book the entire plane as a charter flight. Imagine having the resources to do that... imagine where you could fly to in the world! And it won't cost a penny. We've already seeded some flights into the system for you. Don't worry: they're not real flights, just generated with weighted randomness on the client. Refresh the browser and they're gone, and a new set of flights will have been generated.
 
+I have just added an awesome animation to the  app: you can go there from any flight, and watch an animation of the flight from depart to destination, with daylight hours calculated based on the flight times and the time of day and year. This uses MapLibre and three.js.
+
 It uses MUI controls to give a Google Material look and feel. There's no store at the moment. We might add that later.
 
 More information in the readme in the repo
